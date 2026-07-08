@@ -12,6 +12,8 @@ def reanimate(frames_dir, landmarks_path, coords_path, dubbed_audio_path,
               ratio_min=0.35, ratio_max=1.6, median_k=5, smooth_k=3):
     updated_dir = os.path.join(workdir, 'updated_frames')
     os.makedirs(updated_dir, exist_ok=True)
+    dots_dir = os.path.join(workdir, 'dots_frames')        # NEW
+    os.makedirs(dots_dir, exist_ok=True)
 
     with open(landmarks_path) as f:
         landmarks = json.load(f)
@@ -88,6 +90,7 @@ def reanimate(frames_dir, landmarks_path, coords_path, dubbed_audio_path,
             result = np.where(mask[:, :, np.newaxis] == 255, warped, image)
 
         cv2.imwrite(os.path.join(updated_dir, f'final_{i:05d}.jpg'), result)
+        cv2.imwrite(os.path.join(dots_dir, f'dots_{i:05d}.jpg'), dots_frame)
         result_out.write(result)
 
     dots_out.release()
