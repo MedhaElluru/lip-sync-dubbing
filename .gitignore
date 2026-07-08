@@ -7,11 +7,11 @@ __pycache__/
 data/
 
 # demo videos are large binaries; document them in the README instead
-demo_assets/*.mp4
-demo_assets/*.wav
-demo_assets/updated_frames/
 demo_assets/*
 !demo_assets/stills_compare.jpg
+!demo_assets/source_video.mp4
+!demo_assets/dots_with_audio.mp4
+!demo_assets/result_final.mp4
 
 # Wav2Lip has its own repo — don't nest it
 Wav2Lip/
