@@ -1,0 +1,24 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+
+# data: regenerable, huge, and user uploads don't belong in a repo
+data/
+
+# demo videos are large binaries; document them in the README instead
+demo_assets/*.mp4
+demo_assets/*.wav
+demo_assets/updated_frames/
+demo_assets/*
+!demo_assets/stills_compare.jpg
+
+# Wav2Lip has its own repo — don't nest it
+Wav2Lip/
+
+# stale trained model (per-video, regenerable)
+models/
+
+# scratch
+tmp_probe.wav
+notebooks/.ipynb_checkpoints/

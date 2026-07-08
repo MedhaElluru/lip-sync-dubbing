@@ -1,0 +1,24 @@
+'''
+to run this application:
+python run_app.py
+'''
+
+# --- pinned: these four must stay in lockstep (see NOTES.md) ---
+tensorflow==2.15.0
+keras==2.15.0
+protobuf==3.20.3
+mediapipe==0.10.9
+
+# --- core pipeline ---
+numpy<2
+opencv-python
+librosa
+dtaidistance
+imageio-ffmpeg
+
+# --- app ---
+streamlit
+certifi
+
+# --- diagnostics (audit scripts) ---
+matplotlib
